@@ -1,0 +1,11 @@
+kind,case_id,expected,conclusion,seconds,run_url
+"mutants","C01","block","failure",27,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570103360"
+"clean","C01","pass","success",32,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570108144"
+"mutants","C04","block","failure",33,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570115664"
+"clean","C04","pass","success",34,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570122293"
+"mutants","C07","block","failure",29,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570129418"
+"clean","C07","pass","failure",33,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570136949"
+"mutants","C10","block","failure",30,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570143055"
+"clean","C10","pass","success",28,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570149985"
+"mutants","C13","block","failure",35,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570158335"
+"clean","C13","pass","failure",32,"https://github.com/marioaaziz/iac-scanner-benchmark/actions/runs/46570165295"
