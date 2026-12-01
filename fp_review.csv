@@ -1,0 +1,15 @@
+tool,case_id,rule_id,rule_title,verdict
+checkov,C08,CKV_AWS_189,Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK),real_weakness
+trivy,C08,AWS-0027,EBS volume encryption should use Customer Managed Keys,real_weakness
+checkov,C09,CKV_AWS_184,Ensure resource is encrypted by KMS using a customer managed Key (CMK),real_weakness
+kics,C09,25d251f3-f348-4f95-845c-1090e41a615c,EFS Without KMS,real_weakness
+kics,C02,09c35abf-5852-4622-ac7a-b987b331232e,Cross-Account IAM Assume Role Policy Without ExternalId or MFA,real_weakness
+kics,C02,12b7e704-37f0-4d1e-911a-44bf60c48c21,IAM Role Allows All Principals To Assume,false_alarm
+checkov,C02,CKV_AWS_61,Ensure AWS IAM policy does not allow assume role permission across all services,false_alarm
+kics,C04,92fe237e-074c-4262-81a4-2077acb928c1,Sensitive Port Is Exposed To Wide Private Network,real_weakness
+checkov,C13,CKV2_AWS_10,Ensure CloudTrail trails are integrated with CloudWatch Logs,false_alarm
+checkov,C14,CKV2_AWS_10,Ensure CloudTrail trails are integrated with CloudWatch Logs,false_alarm
+checkov,C13,CKV_AWS_252,Ensure CloudTrail defines an SNS Topic,real_weakness
+checkov,C14,CKV_AWS_252,Ensure CloudTrail defines an SNS Topic,real_weakness
+kics,C13,482b7d26-0bdb-4b5f-bf6f-545826c0a3dd,CloudTrail SNS Topic Name Undefined,real_weakness
+kics,C14,482b7d26-0bdb-4b5f-bf6f-545826c0a3dd,CloudTrail SNS Topic Name Undefined,real_weakness

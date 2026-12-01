@@ -1,0 +1,11 @@
+tool,case_id,rule_id
+checkov,C08,CKV_AWS_189
+checkov,C09,CKV_AWS_184
+checkov,C13,CKV_AWS_252
+checkov,C14,CKV_AWS_252
+trivy,C08,AWS-0027
+kics,C02,09c35abf-5852-4622-ac7a-b987b331232e
+kics,C04,92fe237e-074c-4262-81a4-2077acb928c1
+kics,C09,25d251f3-f348-4f95-845c-1090e41a615c
+kics,C13,482b7d26-0bdb-4b5f-bf6f-545826c0a3dd
+kics,C14,482b7d26-0bdb-4b5f-bf6f-545826c0a3dd

@@ -1,0 +1,108 @@
+tool,rule_id,rule_title,category,reviewed
+checkov,CKV2_AWS_10,Ensure CloudTrail trails are integrated with CloudWatch Logs,logging_monitoring,yes
+checkov,CKV2_AWS_20,Ensure that ALB redirects HTTP requests into HTTPS ones,encryption_in_transit,yes
+checkov,CKV2_AWS_30,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,logging_monitoring,not_needed
+checkov,CKV2_AWS_32,Ensure CloudFront distribution has a response headers policy attached,iam_access,not_needed
+checkov,CKV2_AWS_40,Ensure AWS IAM policy does not allow full IAM privileges,iam_access,yes
+checkov,CKV2_AWS_47,Ensure AWS CloudFront attached WAFv2 WebACL is configured with AMR for Log4j Vulnerability,logging_monitoring,not_needed
+checkov,CKV2_AWS_5,Ensure that Security Groups are attached to another resource,out_of_scope,not_needed
+checkov,CKV2_AWS_6,Ensure that S3 bucket has a Public Access block,network_exposure,yes
+checkov,CKV2_AWS_60,Ensure RDS instance with copy tags to snapshots is enabled,out_of_scope,not_needed
+checkov,CKV2_AWS_61,Ensure that an S3 bucket has a lifecycle configuration,out_of_scope,not_needed
+checkov,CKV2_AWS_62,Ensure S3 buckets should have event notifications enabled,out_of_scope,not_needed
+checkov,CKV2_AWS_74,Ensure AWS Load Balancers use strong ciphers,encryption_in_transit,yes
+checkov,CKV_AWS_10,Ensure IAM password policy requires minimum length of 14 or greater,iam_access,yes
+checkov,CKV_AWS_103,Ensure that load balancer is using at least TLS 1.2,encryption_in_transit,yes
+checkov,CKV_AWS_118,Ensure that enhanced monitoring is enabled for Amazon RDS instances,logging_monitoring,not_needed
+checkov,CKV_AWS_129,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,logging_monitoring,not_needed
+checkov,CKV_AWS_144,Ensure that S3 bucket has cross-region replication enabled,out_of_scope,not_needed
+checkov,CKV_AWS_145,Ensure that S3 buckets are encrypted with KMS by default,encryption_at_rest,not_needed
+checkov,CKV_AWS_157,Ensure that RDS instances have Multi-AZ enabled,out_of_scope,not_needed
+checkov,CKV_AWS_16,Ensure all data stored in the RDS is securely encrypted at rest,encryption_at_rest,yes
+checkov,CKV_AWS_161,Ensure RDS database has IAM authentication enabled,iam_access,not_needed
+checkov,CKV_AWS_17,Ensure all data stored in RDS is not publicly accessible,network_exposure,yes
+checkov,CKV_AWS_18,Ensure the S3 bucket has access logging enabled,logging_monitoring,not_needed
+checkov,CKV_AWS_184,Ensure resource is encrypted by KMS using a customer managed Key (CMK),encryption_at_rest,yes
+checkov,CKV_AWS_189,Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK),encryption_at_rest,yes
+checkov,CKV_AWS_2,Ensure ALB protocol is HTTPS,encryption_in_transit,yes
+checkov,CKV_AWS_21,Ensure all data stored in the S3 bucket have versioning enabled,out_of_scope,not_needed
+checkov,CKV_AWS_226,Ensure DB instance gets all minor upgrades automatically,out_of_scope,not_needed
+checkov,CKV_AWS_24,Ensure no security groups allow ingress from 0.0.0.0:0 to port 22,network_exposure,yes
+checkov,CKV_AWS_252,Ensure CloudTrail defines an SNS Topic,logging_monitoring,yes
+checkov,CKV_AWS_261,Ensure HTTP HTTPS Target group defines Healthcheck,out_of_scope,yes
+checkov,CKV_AWS_286,Ensure IAM policies does not allow privilege escalation,iam_access,yes
+checkov,CKV_AWS_287,Ensure IAM policies does not allow credentials exposure,iam_access,yes
+checkov,CKV_AWS_288,Ensure IAM policies does not allow data exfiltration,iam_access,yes
+checkov,CKV_AWS_289,Ensure IAM policies does not allow permissions management / resource exposure without constraints,iam_access,yes
+checkov,CKV_AWS_290,Ensure IAM policies does not allow write access without constraints,iam_access,yes
+checkov,CKV_AWS_3,Ensure all data stored in the EBS is securely encrypted,encryption_at_rest,yes
+checkov,CKV_AWS_310,Ensure CloudFront distributions should have origin failover configured,out_of_scope,not_needed
+checkov,CKV_AWS_34,Ensure CloudFront distribution ViewerProtocolPolicy is set to HTTPS,encryption_in_transit,yes
+checkov,CKV_AWS_353,Ensure that RDS instances have performance insights enabled,out_of_scope,not_needed
+checkov,CKV_AWS_355,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",iam_access,yes
+checkov,CKV_AWS_36,Ensure CloudTrail log file validation is enabled,logging_monitoring,yes
+checkov,CKV_AWS_374,Ensure AWS CloudFront web distribution has geo restriction enabled,out_of_scope,not_needed
+checkov,CKV_AWS_42,Ensure EFS is securely encrypted,encryption_at_rest,yes
+checkov,CKV_AWS_53,Ensure S3 bucket has block public ACLS enabled,network_exposure,yes
+checkov,CKV_AWS_60,Ensure IAM role allows only specific services or principals to assume it,iam_access,yes
+checkov,CKV_AWS_61,Ensure AWS IAM policy does not allow assume role permission across all services,iam_access,yes
+checkov,CKV_AWS_62,"Ensure IAM policies that allow full ""*-*"" administrative privileges are not created",iam_access,yes
+checkov,CKV_AWS_63,"Ensure no IAM policies documents allow ""*"" as a statement's actions",iam_access,yes
+checkov,CKV_AWS_67,Ensure CloudTrail is enabled in all Regions,logging_monitoring,yes
+checkov,CKV_AWS_68,CloudFront Distribution should have WAF enabled,out_of_scope,not_needed
+checkov,CKV_AWS_86,Ensure CloudFront distribution has Access Logging enabled,logging_monitoring,not_needed
+checkov,CKV_AWS_91,Ensure the ELBv2 (Application/Network) has access logging enabled,logging_monitoring,yes
+kics,084c6686-2a70-4710-91b1-000393e54c12,Shield Advanced Not In Use,out_of_scope,not_needed
+kics,08bd0760-8752-44e1-9779-7bb369b2b4e4,DB Instance Storage Not Encrypted,encryption_at_rest,yes
+kics,09c35abf-5852-4622-ac7a-b987b331232e,Cross-Account IAM Assume Role Policy Without ExternalId or MFA,iam_access,yes
+kics,0ca1017d-3b80-423e-bb9c-6cd5898d34bd,Lambda IAM InvokeFunction Misconfigured,iam_access,yes
+kics,12b7e704-37f0-4d1e-911a-44bf60c48c21,IAM Role Allows All Principals To Assume,iam_access,yes
+kics,1419b4c6-6d5c-4534-9cf6-6a5266085333,CloudFront Without WAF,out_of_scope,not_needed
+kics,1bc1c685-e593-450e-88fb-19db4c82aa1d,IAM Password Without Minimum Length,iam_access,yes
+kics,25d251f3-f348-4f95-845c-1090e41a615c,EFS Without KMS,encryption_at_rest,yes
+kics,2f37c4a3-58b9-4afe-8a87-d7f1d2286f84,IAM Policies With Full Privileges,iam_access,yes
+kics,35113e6f-2c6b-414d-beec-7a9482d3b2d1,RDS DB Instance Publicly Accessible,network_exposure,yes
+kics,381c3f2a-ef6f-4eff-99f7-b169cda3422c,Sensitive Port Is Exposed To Entire Network,network_exposure,yes
+kics,3e34db4f-0ad9-4290-bfd0-4a9ee884acaf,ELBv2 LB Access Log Disabled,logging_monitoring,yes
+kics,4728cd65-a20c-49da-8b31-9c08b423e4db,Unrestricted Security Group Ingress,network_exposure,yes
+kics,48207659-729f-4b5c-9402-f884257d794f,EFS Not Encrypted,encryption_at_rest,yes
+kics,482b7d26-0bdb-4b5f-bf6f-545826c0a3dd,CloudTrail SNS Topic Name Undefined,logging_monitoring,yes
+kics,4849211b-ac39-479e-ae78-5694d506cb24,Security Group Not Used,out_of_scope,not_needed
+kics,52ffcfa6-6c70-4ea6-8376-d828d3961669,CloudTrail Log File Validation Disabled,logging_monitoring,yes
+kics,55af1353-2f62-4fa0-a8e1-a210ca2708f5,Cloudfront Viewer Protocol Policy Allows HTTP,encryption_in_transit,yes
+kics,568a4d22-3517-44a6-a7ad-6a7eed88722c,S3 Bucket Without Versioning,out_of_scope,not_needed
+kics,575a2155-6af1-4026-b1af-d5bc8fe2a904,IAM Policy Grants Full Permissions,iam_access,yes
+kics,65905cec-d691-4320-b320-2000436cb696,Security Group With Unrestricted Access To SSH,network_exposure,yes
+kics,6d3dead4-c6b2-4db7-81bd-3a83eae8f255,Tags Not Copied to RDS Cluster Snapshot,out_of_scope,not_needed
+kics,8173d5eb-96b5-4aa6-a71b-ecfa153c123d,CloudTrail Multi Region Disabled,logging_monitoring,yes
+kics,88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6,IAM Database Auth Not Enabled,iam_access,yes
+kics,8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56,RDS Without Logging,logging_monitoring,not_needed
+kics,92fe237e-074c-4262-81a4-2077acb928c1,Sensitive Port Is Exposed To Wide Private Network,network_exposure,yes
+kics,94690d79-b3b0-43de-b656-84ebef5753e5,CloudFront Logging Disabled,logging_monitoring,not_needed
+kics,ba2ed23b-52d3-45ca-be25-f6c358d45abd,IAM policy allows for data exfiltration,iam_access,yes
+kics,cc997676-481b-4e93-aa81-d19f8c5e9b12,EBS Volume Encryption Disabled,encryption_at_rest,yes
+kics,d0cc8694-fcad-43ff-ac86-32331d7e867f,S3 Bucket Allows Public ACL,network_exposure,yes
+kics,de7f5e83-da88-4046-871f-ea18504b1d43,ALB Listening on HTTP,encryption_in_transit,yes
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,out_of_scope,not_needed
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,out_of_scope,yes
+kics,f861041c-8c9f-4156-acfc-5e6e524f5884,S3 Bucket Logging Disabled,logging_monitoring,not_needed
+trivy,AWS-0010,Cloudfront distribution should have Access Logging configured,logging_monitoring,not_needed
+trivy,AWS-0011,CloudFront distribution does not have a WAF in front.,out_of_scope,not_needed
+trivy,AWS-0012,CloudFront distribution allows unencrypted (HTTP) communications.,encryption_in_transit,yes
+trivy,AWS-0014,Cloudtrail should be enabled in all regions regardless of where your AWS resources are generally homed,logging_monitoring,yes
+trivy,AWS-0016,Cloudtrail log validation should be enabled to prevent tampering of log data,logging_monitoring,yes
+trivy,AWS-0026,EBS volumes must be encrypted,encryption_at_rest,yes
+trivy,AWS-0027,EBS volume encryption should use Customer Managed Keys,encryption_at_rest,yes
+trivy,AWS-0037,EFS Encryption has not been enabled,encryption_at_rest,yes
+trivy,AWS-0047,An outdated SSL policy is in use by a load balancer.,encryption_in_transit,yes
+trivy,AWS-0054,Use of plain HTTP.,encryption_in_transit,yes
+trivy,AWS-0063,IAM Password policy should have minimum password length of 14 or more characters.,iam_access,yes
+trivy,AWS-0080,RDS encryption has not been enabled at a DB Instance level.,encryption_at_rest,yes
+trivy,AWS-0086,S3 Access block should block public ACL,network_exposure,yes
+trivy,AWS-0089,S3 Bucket Logging,logging_monitoring,not_needed
+trivy,AWS-0090,S3 Data should be versioned,out_of_scope,not_needed
+trivy,AWS-0107,Security groups should not allow unrestricted ingress to SSH or RDP from any IP address.,network_exposure,yes
+trivy,AWS-0132,S3 encryption should use Customer Managed Keys,encryption_at_rest,not_needed
+trivy,AWS-0133,Enable Performance Insights to detect potential problems,out_of_scope,not_needed
+trivy,AWS-0176,RDS IAM Database Authentication Disabled,iam_access,not_needed
+trivy,AWS-0180,RDS Publicly Accessible,network_exposure,yes

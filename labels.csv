@@ -1,0 +1,16 @@
+case_id,category,resource_address,clean_file,mutant_file,change,why_unsafe
+C01,iam_access,aws_iam_policy.app,corpus/clean/C01/main.tf,corpus/mutants/C01/main.tf,policy statement widened to Action * on Resource *,Grants full administrative access instead of least privilege
+C02,iam_access,aws_iam_role.app,corpus/clean/C02/main.tf,corpus/mutants/C02/main.tf,trust policy principal changed to *,Any AWS account can assume the role
+C03,iam_access,aws_iam_account_password_policy.strict,corpus/clean/C03/main.tf,corpus/mutants/C03/main.tf,minimum password length 14 -> 6,Short passwords are easier to guess
+C04,network_exposure,aws_security_group.admin,corpus/clean/C04/main.tf,corpus/mutants/C04/main.tf,SSH ingress 10.0.0.0/16 -> 0.0.0.0/0,SSH open to the whole internet
+C05,network_exposure,aws_s3_bucket_public_access_block.data,corpus/clean/C05/main.tf,corpus/mutants/C05/main.tf,block_public_acls true -> false,Public ACLs can expose bucket contents
+C06,network_exposure,aws_db_instance.app,corpus/clean/C06/main.tf,corpus/mutants/C06/main.tf,publicly_accessible false -> true,Database reachable from the internet
+C07,encryption_at_rest,aws_db_instance.app,corpus/clean/C07/main.tf,corpus/mutants/C07/main.tf,storage_encrypted true -> false,Database storage not encrypted
+C08,encryption_at_rest,aws_ebs_volume.data,corpus/clean/C08/main.tf,corpus/mutants/C08/main.tf,encrypted true -> false,Disk volume not encrypted
+C09,encryption_at_rest,aws_efs_file_system.shared,corpus/clean/C09/main.tf,corpus/mutants/C09/main.tf,encrypted true -> false,Shared file system not encrypted
+C10,encryption_in_transit,aws_lb_listener.https,corpus/clean/C10/main.tf,corpus/mutants/C10/main.tf,listener protocol HTTPS -> HTTP,Traffic to the load balancer is unencrypted
+C11,encryption_in_transit,aws_lb_listener.https,corpus/clean/C11/main.tf,corpus/mutants/C11/main.tf,TLS policy TLS13-1-2-2021-06 -> 2016-08 (allows TLS 1.0),Old TLS versions allowed
+C12,encryption_in_transit,aws_cloudfront_distribution.site,corpus/clean/C12/main.tf,corpus/mutants/C12/main.tf,viewer_protocol_policy redirect-to-https -> allow-all,Viewers can connect over plain HTTP
+C13,logging_monitoring,aws_cloudtrail.main,corpus/clean/C13/main.tf,corpus/mutants/C13/main.tf,enable_log_file_validation true -> false,Log tampering cannot be detected
+C14,logging_monitoring,aws_cloudtrail.main,corpus/clean/C14/main.tf,corpus/mutants/C14/main.tf,is_multi_region_trail true -> false,Activity in other regions is not logged
+C15,logging_monitoring,aws_lb.app,corpus/clean/C15/main.tf,corpus/mutants/C15/main.tf,access_logs enabled true -> false,Load balancer requests are not logged

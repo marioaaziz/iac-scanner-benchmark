@@ -1,0 +1,4 @@
+tool_a,tool_b,both,either,jaccard
+checkov,trivy,12,15,0.80
+checkov,kics,13,15,0.87
+trivy,kics,11,14,0.79

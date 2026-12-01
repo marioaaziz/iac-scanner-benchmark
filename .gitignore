@@ -1,0 +1,6 @@
+.tf-plugin-cache/
+.terraform/
+.terraform.lock.hcl
+*.sarif
+results_sarif.sarif
+.DS_Store

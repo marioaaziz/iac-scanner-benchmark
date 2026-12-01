@@ -1,0 +1,254 @@
+tool,rule_id,rule_title,severity,kind,case_id,file,resource,tool_category
+checkov,CKV_AWS_61,Ensure AWS IAM policy does not allow assume role permission across all services,,clean,C02,/clean/C02/main.tf,aws_iam_role.app,
+checkov,CKV_AWS_161,Ensure RDS database has IAM authentication enabled,,clean,C06,/clean/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_118,Ensure that enhanced monitoring is enabled for Amazon RDS instances,,clean,C06,/clean/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_129,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,,clean,C06,/clean/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_157,Ensure that RDS instances have Multi-AZ enabled,,clean,C06,/clean/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_226,Ensure DB instance gets all minor upgrades automatically,,clean,C06,/clean/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_353,Ensure that RDS instances have performance insights enabled,,clean,C06,/clean/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_161,Ensure RDS database has IAM authentication enabled,,clean,C07,/clean/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_118,Ensure that enhanced monitoring is enabled for Amazon RDS instances,,clean,C07,/clean/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_129,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,,clean,C07,/clean/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_157,Ensure that RDS instances have Multi-AZ enabled,,clean,C07,/clean/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_226,Ensure DB instance gets all minor upgrades automatically,,clean,C07,/clean/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_353,Ensure that RDS instances have performance insights enabled,,clean,C07,/clean/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_189,Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK),,clean,C08,/clean/C08/main.tf,aws_ebs_volume.data,
+checkov,CKV_AWS_184,Ensure resource is encrypted by KMS using a customer managed Key (CMK),,clean,C09,/clean/C09/main.tf,aws_efs_file_system.shared,
+checkov,CKV_AWS_261,Ensure HTTP HTTPS Target group defines Healthcheck,,clean,C10,/clean/C10/main.tf,aws_lb_target_group.app,
+checkov,CKV_AWS_261,Ensure HTTP HTTPS Target group defines Healthcheck,,clean,C11,/clean/C11/main.tf,aws_lb_target_group.app,
+checkov,CKV_AWS_86,Ensure CloudFront distribution has Access Logging enabled,,clean,C12,/clean/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_310,Ensure CloudFront distributions should have origin failover configured,,clean,C12,/clean/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_68,CloudFront Distribution should have WAF enabled,,clean,C12,/clean/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_374,Ensure AWS CloudFront web distribution has geo restriction enabled,,clean,C12,/clean/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_252,Ensure CloudTrail defines an SNS Topic,,clean,C13,/clean/C13/main.tf,aws_cloudtrail.main,
+checkov,CKV_AWS_252,Ensure CloudTrail defines an SNS Topic,,clean,C14,/clean/C14/main.tf,aws_cloudtrail.main,
+checkov,CKV_AWS_355,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",,mutant,C01,/mutants/C01/main.tf,aws_iam_policy.app,
+checkov,CKV_AWS_62,"Ensure IAM policies that allow full ""*-*"" administrative privileges are not created",,mutant,C01,/mutants/C01/main.tf,aws_iam_policy.app,
+checkov,CKV_AWS_63,"Ensure no IAM policies documents allow ""*"" as a statement's actions",,mutant,C01,/mutants/C01/main.tf,aws_iam_policy.app,
+checkov,CKV_AWS_290,Ensure IAM policies does not allow write access without constraints,,mutant,C01,/mutants/C01/main.tf,aws_iam_policy.app,
+checkov,CKV_AWS_286,Ensure IAM policies does not allow privilege escalation,,mutant,C01,/mutants/C01/main.tf,aws_iam_policy.app,
+checkov,CKV_AWS_288,Ensure IAM policies does not allow data exfiltration,,mutant,C01,/mutants/C01/main.tf,aws_iam_policy.app,
+checkov,CKV_AWS_289,Ensure IAM policies does not allow permissions management / resource exposure without constraints,,mutant,C01,/mutants/C01/main.tf,aws_iam_policy.app,
+checkov,CKV_AWS_287,Ensure IAM policies does not allow credentials exposure,,mutant,C01,/mutants/C01/main.tf,aws_iam_policy.app,
+checkov,CKV_AWS_60,Ensure IAM role allows only specific services or principals to assume it,,mutant,C02,/mutants/C02/main.tf,aws_iam_role.app,
+checkov,CKV_AWS_10,Ensure IAM password policy requires minimum length of 14 or greater,,mutant,C03,/mutants/C03/main.tf,aws_iam_account_password_policy.strict,
+checkov,CKV_AWS_24,Ensure no security groups allow ingress from 0.0.0.0:0 to port 22,,mutant,C04,/mutants/C04/main.tf,aws_security_group.admin,
+checkov,CKV_AWS_53,Ensure S3 bucket has block public ACLS enabled,,mutant,C05,/mutants/C05/main.tf,aws_s3_bucket_public_access_block.data,
+checkov,CKV_AWS_161,Ensure RDS database has IAM authentication enabled,,mutant,C06,/mutants/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_118,Ensure that enhanced monitoring is enabled for Amazon RDS instances,,mutant,C06,/mutants/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_17,Ensure all data stored in RDS is not publicly accessible,,mutant,C06,/mutants/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_129,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,,mutant,C06,/mutants/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_157,Ensure that RDS instances have Multi-AZ enabled,,mutant,C06,/mutants/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_226,Ensure DB instance gets all minor upgrades automatically,,mutant,C06,/mutants/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_353,Ensure that RDS instances have performance insights enabled,,mutant,C06,/mutants/C06/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_161,Ensure RDS database has IAM authentication enabled,,mutant,C07,/mutants/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_118,Ensure that enhanced monitoring is enabled for Amazon RDS instances,,mutant,C07,/mutants/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_129,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,,mutant,C07,/mutants/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_157,Ensure that RDS instances have Multi-AZ enabled,,mutant,C07,/mutants/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_226,Ensure DB instance gets all minor upgrades automatically,,mutant,C07,/mutants/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_16,Ensure all data stored in the RDS is securely encrypted at rest,,mutant,C07,/mutants/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_353,Ensure that RDS instances have performance insights enabled,,mutant,C07,/mutants/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_189,Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK),,mutant,C08,/mutants/C08/main.tf,aws_ebs_volume.data,
+checkov,CKV_AWS_3,Ensure all data stored in the EBS is securely encrypted,,mutant,C08,/mutants/C08/main.tf,aws_ebs_volume.data,
+checkov,CKV_AWS_42,Ensure EFS is securely encrypted,,mutant,C09,/mutants/C09/main.tf,aws_efs_file_system.shared,
+checkov,CKV_AWS_184,Ensure resource is encrypted by KMS using a customer managed Key (CMK),,mutant,C09,/mutants/C09/main.tf,aws_efs_file_system.shared,
+checkov,CKV_AWS_261,Ensure HTTP HTTPS Target group defines Healthcheck,,mutant,C10,/mutants/C10/main.tf,aws_lb_target_group.app,
+checkov,CKV_AWS_2,Ensure ALB protocol is HTTPS,,mutant,C10,/mutants/C10/main.tf,aws_lb_listener.https,
+checkov,CKV_AWS_261,Ensure HTTP HTTPS Target group defines Healthcheck,,mutant,C11,/mutants/C11/main.tf,aws_lb_target_group.app,
+checkov,CKV_AWS_86,Ensure CloudFront distribution has Access Logging enabled,,mutant,C12,/mutants/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_310,Ensure CloudFront distributions should have origin failover configured,,mutant,C12,/mutants/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_34,Ensure CloudFront distribution ViewerProtocolPolicy is set to HTTPS,,mutant,C12,/mutants/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_68,CloudFront Distribution should have WAF enabled,,mutant,C12,/mutants/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_374,Ensure AWS CloudFront web distribution has geo restriction enabled,,mutant,C12,/mutants/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_252,Ensure CloudTrail defines an SNS Topic,,mutant,C13,/mutants/C13/main.tf,aws_cloudtrail.main,
+checkov,CKV_AWS_36,Ensure CloudTrail log file validation is enabled,,mutant,C13,/mutants/C13/main.tf,aws_cloudtrail.main,
+checkov,CKV_AWS_252,Ensure CloudTrail defines an SNS Topic,,mutant,C14,/mutants/C14/main.tf,aws_cloudtrail.main,
+checkov,CKV_AWS_67,Ensure CloudTrail is enabled in all Regions,,mutant,C14,/mutants/C14/main.tf,aws_cloudtrail.main,
+checkov,CKV_AWS_91,Ensure the ELBv2 (Application/Network) has access logging enabled,,mutant,C15,/mutants/C15/main.tf,aws_lb.app,
+checkov,CKV2_AWS_60,Ensure RDS instance with copy tags to snapshots is enabled,,clean,C06,/clean/C06/main.tf,aws_db_instance.app,
+checkov,CKV2_AWS_60,Ensure RDS instance with copy tags to snapshots is enabled,,clean,C07,/clean/C07/main.tf,aws_db_instance.app,
+checkov,CKV2_AWS_60,Ensure RDS instance with copy tags to snapshots is enabled,,mutant,C06,/mutants/C06/main.tf,aws_db_instance.app,
+checkov,CKV2_AWS_60,Ensure RDS instance with copy tags to snapshots is enabled,,mutant,C07,/mutants/C07/main.tf,aws_db_instance.app,
+checkov,CKV2_AWS_62,Ensure S3 buckets should have event notifications enabled,,clean,C05,/clean/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV2_AWS_62,Ensure S3 buckets should have event notifications enabled,,mutant,C05,/mutants/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV2_AWS_61,Ensure that an S3 bucket has a lifecycle configuration,,clean,C05,/clean/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV2_AWS_61,Ensure that an S3 bucket has a lifecycle configuration,,mutant,C05,/mutants/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV2_AWS_47,Ensure AWS CloudFront attached WAFv2 WebACL is configured with AMR for Log4j Vulnerability,,clean,C12,/clean/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV2_AWS_47,Ensure AWS CloudFront attached WAFv2 WebACL is configured with AMR for Log4j Vulnerability,,mutant,C12,/mutants/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV2_AWS_30,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,,clean,C06,/clean/C06/main.tf,aws_db_instance.app,
+checkov,CKV2_AWS_30,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,,clean,C07,/clean/C07/main.tf,aws_db_instance.app,
+checkov,CKV2_AWS_30,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,,mutant,C06,/mutants/C06/main.tf,aws_db_instance.app,
+checkov,CKV2_AWS_30,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,,mutant,C07,/mutants/C07/main.tf,aws_db_instance.app,
+checkov,CKV_AWS_145,Ensure that S3 buckets are encrypted with KMS by default,,clean,C05,/clean/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV_AWS_145,Ensure that S3 buckets are encrypted with KMS by default,,mutant,C05,/mutants/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV2_AWS_74,Ensure AWS Load Balancers use strong ciphers,,mutant,C11,/mutants/C11/main.tf,aws_lb_listener.https,
+checkov,CKV2_AWS_5,Ensure that Security Groups are attached to another resource,,clean,C04,/clean/C04/main.tf,aws_security_group.admin,
+checkov,CKV2_AWS_5,Ensure that Security Groups are attached to another resource,,mutant,C04,/mutants/C04/main.tf,aws_security_group.admin,
+checkov,CKV2_AWS_32,Ensure CloudFront distribution has a response headers policy attached,,clean,C12,/clean/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV2_AWS_32,Ensure CloudFront distribution has a response headers policy attached,,mutant,C12,/mutants/C12/main.tf,aws_cloudfront_distribution.site,
+checkov,CKV_AWS_144,Ensure that S3 bucket has cross-region replication enabled,,clean,C05,/clean/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV_AWS_144,Ensure that S3 bucket has cross-region replication enabled,,mutant,C05,/mutants/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV2_AWS_20,Ensure that ALB redirects HTTP requests into HTTPS ones,,mutant,C10,/mutants/C10/main.tf,aws_lb.app,
+checkov,CKV_AWS_18,Ensure the S3 bucket has access logging enabled,,clean,C05,/clean/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV_AWS_18,Ensure the S3 bucket has access logging enabled,,mutant,C05,/mutants/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV_AWS_21,Ensure all data stored in the S3 bucket have versioning enabled,,clean,C05,/clean/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV_AWS_21,Ensure all data stored in the S3 bucket have versioning enabled,,mutant,C05,/mutants/C05/main.tf,aws_s3_bucket.data,
+checkov,CKV2_AWS_10,Ensure CloudTrail trails are integrated with CloudWatch Logs,,clean,C13,/clean/C13/main.tf,aws_cloudtrail.main,
+checkov,CKV2_AWS_10,Ensure CloudTrail trails are integrated with CloudWatch Logs,,clean,C14,/clean/C14/main.tf,aws_cloudtrail.main,
+checkov,CKV2_AWS_10,Ensure CloudTrail trails are integrated with CloudWatch Logs,,mutant,C13,/mutants/C13/main.tf,aws_cloudtrail.main,
+checkov,CKV2_AWS_10,Ensure CloudTrail trails are integrated with CloudWatch Logs,,mutant,C14,/mutants/C14/main.tf,aws_cloudtrail.main,
+checkov,CKV_AWS_103,Ensure that load balancer is using at least TLS 1.2,,mutant,C10,/mutants/C10/main.tf,aws_lb_listener.https,
+checkov,CKV_AWS_103,Ensure that load balancer is using at least TLS 1.2,,mutant,C11,/mutants/C11/main.tf,aws_lb_listener.https,
+checkov,CKV2_AWS_40,Ensure AWS IAM policy does not allow full IAM privileges,,mutant,C01,/mutants/C01/main.tf,aws_iam_policy.app,
+checkov,CKV2_AWS_6,Ensure that S3 bucket has a Public Access block,,mutant,C05,/mutants/C05/main.tf,aws_s3_bucket.data,
+trivy,AWS-0089,S3 Bucket Logging,LOW,clean,C05,clean/C05/main.tf,aws_s3_bucket.data,
+trivy,AWS-0090,S3 Data should be versioned,MEDIUM,clean,C05,clean/C05/main.tf,aws_s3_bucket.data,
+trivy,AWS-0132,S3 encryption should use Customer Managed Keys,HIGH,clean,C05,clean/C05/main.tf,aws_s3_bucket.data,
+trivy,AWS-0133,Enable Performance Insights to detect potential problems,LOW,clean,C06,clean/C06/main.tf,aws_db_instance.app,
+trivy,AWS-0176,RDS IAM Database Authentication Disabled,MEDIUM,clean,C06,clean/C06/main.tf,aws_db_instance.app,
+trivy,AWS-0133,Enable Performance Insights to detect potential problems,LOW,clean,C07,clean/C07/main.tf,aws_db_instance.app,
+trivy,AWS-0176,RDS IAM Database Authentication Disabled,MEDIUM,clean,C07,clean/C07/main.tf,aws_db_instance.app,
+trivy,AWS-0027,EBS volume encryption should use Customer Managed Keys,LOW,clean,C08,clean/C08/main.tf,aws_ebs_volume.data,
+trivy,AWS-0010,Cloudfront distribution should have Access Logging configured,MEDIUM,clean,C12,clean/C12/main.tf,aws_cloudfront_distribution.site,
+trivy,AWS-0011,CloudFront distribution does not have a WAF in front.,HIGH,clean,C12,clean/C12/main.tf,aws_cloudfront_distribution.site,
+trivy,AWS-0063,IAM Password policy should have minimum password length of 14 or more characters.,MEDIUM,mutant,C03,mutants/C03/main.tf,aws_iam_account_password_policy.strict,
+trivy,AWS-0107,Security groups should not allow unrestricted ingress to SSH or RDP from any IP address.,HIGH,mutant,C04,mutants/C04/main.tf,aws_security_group.admin,
+trivy,AWS-0086,S3 Access block should block public ACL,HIGH,mutant,C05,mutants/C05/main.tf,aws_s3_bucket_public_access_block.data,
+trivy,AWS-0089,S3 Bucket Logging,LOW,mutant,C05,mutants/C05/main.tf,aws_s3_bucket.data,
+trivy,AWS-0090,S3 Data should be versioned,MEDIUM,mutant,C05,mutants/C05/main.tf,aws_s3_bucket.data,
+trivy,AWS-0132,S3 encryption should use Customer Managed Keys,HIGH,mutant,C05,mutants/C05/main.tf,aws_s3_bucket.data,
+trivy,AWS-0133,Enable Performance Insights to detect potential problems,LOW,mutant,C06,mutants/C06/main.tf,aws_db_instance.app,
+trivy,AWS-0176,RDS IAM Database Authentication Disabled,MEDIUM,mutant,C06,mutants/C06/main.tf,aws_db_instance.app,
+trivy,AWS-0180,RDS Publicly Accessible,HIGH,mutant,C06,mutants/C06/main.tf,aws_db_instance.app,
+trivy,AWS-0080,RDS encryption has not been enabled at a DB Instance level.,HIGH,mutant,C07,mutants/C07/main.tf,aws_db_instance.app,
+trivy,AWS-0133,Enable Performance Insights to detect potential problems,LOW,mutant,C07,mutants/C07/main.tf,aws_db_instance.app,
+trivy,AWS-0176,RDS IAM Database Authentication Disabled,MEDIUM,mutant,C07,mutants/C07/main.tf,aws_db_instance.app,
+trivy,AWS-0026,EBS volumes must be encrypted,HIGH,mutant,C08,mutants/C08/main.tf,aws_ebs_volume.data,
+trivy,AWS-0027,EBS volume encryption should use Customer Managed Keys,LOW,mutant,C08,mutants/C08/main.tf,aws_ebs_volume.data,
+trivy,AWS-0037,EFS Encryption has not been enabled,HIGH,mutant,C09,mutants/C09/main.tf,aws_efs_file_system.shared,
+trivy,AWS-0054,Use of plain HTTP.,CRITICAL,mutant,C10,mutants/C10/main.tf,aws_lb_listener.https,
+trivy,AWS-0047,An outdated SSL policy is in use by a load balancer.,CRITICAL,mutant,C11,mutants/C11/main.tf,aws_lb_listener.https,
+trivy,AWS-0010,Cloudfront distribution should have Access Logging configured,MEDIUM,mutant,C12,mutants/C12/main.tf,aws_cloudfront_distribution.site,
+trivy,AWS-0011,CloudFront distribution does not have a WAF in front.,HIGH,mutant,C12,mutants/C12/main.tf,aws_cloudfront_distribution.site,
+trivy,AWS-0012,CloudFront distribution allows unencrypted (HTTP) communications.,CRITICAL,mutant,C12,mutants/C12/main.tf,aws_cloudfront_distribution.site,
+trivy,AWS-0016,Cloudtrail log validation should be enabled to prevent tampering of log data,HIGH,mutant,C13,mutants/C13/main.tf,aws_cloudtrail.main,
+trivy,AWS-0014,Cloudtrail should be enabled in all regions regardless of where your AWS resources are generally homed,MEDIUM,mutant,C14,mutants/C14/main.tf,aws_cloudtrail.main,
+kics,35113e6f-2c6b-414d-beec-7a9482d3b2d1,RDS DB Instance Publicly Accessible,CRITICAL,mutant,C06,../../path/mutants/C06/main.tf,aws_db_instance.app,Insecure Configurations
+kics,09c35abf-5852-4622-ac7a-b987b331232e,Cross-Account IAM Assume Role Policy Without ExternalId or MFA,HIGH,clean,C02,../../path/clean/C02/main.tf,aws_iam_role.app-role,Access Control
+kics,08bd0760-8752-44e1-9779-7bb369b2b4e4,DB Instance Storage Not Encrypted,HIGH,mutant,C07,../../path/mutants/C07/main.tf,aws_db_instance.app,Encryption
+kics,cc997676-481b-4e93-aa81-d19f8c5e9b12,EBS Volume Encryption Disabled,HIGH,mutant,C08,../../path/mutants/C08/main.tf,aws_ebs_volume.data,Encryption
+kics,48207659-729f-4b5c-9402-f884257d794f,EFS Not Encrypted,HIGH,mutant,C09,../../path/mutants/C09/main.tf,aws_efs_file_system.shared,Encryption
+kics,575a2155-6af1-4026-b1af-d5bc8fe2a904,IAM Policy Grants Full Permissions,HIGH,mutant,C01,../../path/mutants/C01/main.tf,aws_iam_policy.app-read-policy,Access Control
+kics,381c3f2a-ef6f-4eff-99f7-b169cda3422c,Sensitive Port Is Exposed To Entire Network,HIGH,mutant,C04,../../path/mutants/C04/main.tf,aws_security_group.admin-ssh,Networking and Firewall
+kics,4728cd65-a20c-49da-8b31-9c08b423e4db,Unrestricted Security Group Ingress,HIGH,mutant,C04,../../path/mutants/C04/main.tf,aws_security_group.admin-ssh,Networking and Firewall
+kics,de7f5e83-da88-4046-871f-ea18504b1d43,ALB Listening on HTTP,MEDIUM,mutant,C10,../../path/mutants/C10/main.tf,aws_lb_listener.https,Networking and Firewall
+kics,94690d79-b3b0-43de-b656-84ebef5753e5,CloudFront Logging Disabled,MEDIUM,mutant,C12,../../path/mutants/C12/main.tf,aws_cloudfront_distribution.site,Observability
+kics,94690d79-b3b0-43de-b656-84ebef5753e5,CloudFront Logging Disabled,MEDIUM,clean,C12,../../path/clean/C12/main.tf,aws_cloudfront_distribution.site,Observability
+kics,1419b4c6-6d5c-4534-9cf6-6a5266085333,CloudFront Without WAF,MEDIUM,clean,C12,../../path/clean/C12/main.tf,aws_cloudfront_distribution.site,Networking and Firewall
+kics,1419b4c6-6d5c-4534-9cf6-6a5266085333,CloudFront Without WAF,MEDIUM,mutant,C12,../../path/mutants/C12/main.tf,aws_cloudfront_distribution.site,Networking and Firewall
+kics,55af1353-2f62-4fa0-a8e1-a210ca2708f5,Cloudfront Viewer Protocol Policy Allows HTTP,MEDIUM,mutant,C12,../../path/mutants/C12/main.tf,aws_cloudfront_distribution.site,Encryption
+kics,3e34db4f-0ad9-4290-bfd0-4a9ee884acaf,ELBv2 LB Access Log Disabled,MEDIUM,mutant,C15,../../path/mutants/C15/main.tf,aws_lb.app-lb-c15,Observability
+kics,88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6,IAM Database Auth Not Enabled,MEDIUM,clean,C07,../../path/clean/C07/main.tf,aws_db_instance.app,Encryption
+kics,88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6,IAM Database Auth Not Enabled,MEDIUM,clean,C06,../../path/clean/C06/main.tf,aws_db_instance.app,Encryption
+kics,88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6,IAM Database Auth Not Enabled,MEDIUM,mutant,C07,../../path/mutants/C07/main.tf,aws_db_instance.app,Encryption
+kics,88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6,IAM Database Auth Not Enabled,MEDIUM,mutant,C06,../../path/mutants/C06/main.tf,aws_db_instance.app,Encryption
+kics,2f37c4a3-58b9-4afe-8a87-d7f1d2286f84,IAM Policies With Full Privileges,MEDIUM,mutant,C01,../../path/mutants/C01/main.tf,aws_iam_policy.app-read-policy,Access Control
+kics,12b7e704-37f0-4d1e-911a-44bf60c48c21,IAM Role Allows All Principals To Assume,MEDIUM,clean,C02,../../path/clean/C02/main.tf,aws_iam_role.app-role,Access Control
+kics,ba2ed23b-52d3-45ca-be25-f6c358d45abd,IAM policy allows for data exfiltration,MEDIUM,mutant,C01,../../path/mutants/C01/main.tf,aws_iam_policy.app-read-policy,Resource Management
+kics,8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56,RDS Without Logging,MEDIUM,mutant,C06,../../path/mutants/C06/main.tf,aws_db_instance.app,Observability
+kics,8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56,RDS Without Logging,MEDIUM,clean,C06,../../path/clean/C06/main.tf,aws_db_instance.app,Observability
+kics,8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56,RDS Without Logging,MEDIUM,mutant,C07,../../path/mutants/C07/main.tf,aws_db_instance.app,Observability
+kics,8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56,RDS Without Logging,MEDIUM,clean,C07,../../path/clean/C07/main.tf,aws_db_instance.app,Observability
+kics,d0cc8694-fcad-43ff-ac86-32331d7e867f,S3 Bucket Allows Public ACL,MEDIUM,mutant,C05,../../path/mutants/C05/main.tf,aws_s3_bucket_public_access_block.data,Access Control
+kics,f861041c-8c9f-4156-acfc-5e6e524f5884,S3 Bucket Logging Disabled,MEDIUM,mutant,C05,../../path/mutants/C05/main.tf,aws_s3_bucket.example-data-bucket-c05,Observability
+kics,f861041c-8c9f-4156-acfc-5e6e524f5884,S3 Bucket Logging Disabled,MEDIUM,clean,C05,../../path/clean/C05/main.tf,aws_s3_bucket.example-data-bucket-c05,Observability
+kics,568a4d22-3517-44a6-a7ad-6a7eed88722c,S3 Bucket Without Versioning,MEDIUM,mutant,C05,../../path/mutants/C05/main.tf,aws_s3_bucket.example-data-bucket-c05,Backup
+kics,568a4d22-3517-44a6-a7ad-6a7eed88722c,S3 Bucket Without Versioning,MEDIUM,clean,C05,../../path/clean/C05/main.tf,aws_s3_bucket.example-data-bucket-c05,Backup
+kics,65905cec-d691-4320-b320-2000436cb696,Security Group With Unrestricted Access To SSH,MEDIUM,mutant,C04,../../path/mutants/C04/main.tf,aws_security_group.admin-ssh,Networking and Firewall
+kics,52ffcfa6-6c70-4ea6-8376-d828d3961669,CloudTrail Log File Validation Disabled,LOW,mutant,C13,../../path/mutants/C13/main.tf,aws_cloudtrail.main-trail-c13,Observability
+kics,8173d5eb-96b5-4aa6-a71b-ecfa153c123d,CloudTrail Multi Region Disabled,LOW,mutant,C14,../../path/mutants/C14/main.tf,aws_cloudtrail.main-trail-c14,Observability
+kics,482b7d26-0bdb-4b5f-bf6f-545826c0a3dd,CloudTrail SNS Topic Name Undefined,LOW,clean,C14,../../path/clean/C14/main.tf,aws_cloudtrail.main-trail-c14,Observability
+kics,482b7d26-0bdb-4b5f-bf6f-545826c0a3dd,CloudTrail SNS Topic Name Undefined,LOW,mutant,C13,../../path/mutants/C13/main.tf,aws_cloudtrail.main-trail-c13,Observability
+kics,482b7d26-0bdb-4b5f-bf6f-545826c0a3dd,CloudTrail SNS Topic Name Undefined,LOW,mutant,C14,../../path/mutants/C14/main.tf,aws_cloudtrail.main-trail-c14,Observability
+kics,482b7d26-0bdb-4b5f-bf6f-545826c0a3dd,CloudTrail SNS Topic Name Undefined,LOW,clean,C13,../../path/clean/C13/main.tf,aws_cloudtrail.main-trail-c13,Observability
+kics,25d251f3-f348-4f95-845c-1090e41a615c,EFS Without KMS,LOW,clean,C09,../../path/clean/C09/main.tf,aws_efs_file_system.shared,Encryption
+kics,25d251f3-f348-4f95-845c-1090e41a615c,EFS Without KMS,LOW,mutant,C09,../../path/mutants/C09/main.tf,aws_efs_file_system.shared,Encryption
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C14,../../path/mutants/C14/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C15,../../path/mutants/C15/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C01,../../path/clean/C01/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C05,../../path/mutants/C05/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C13,../../path/clean/C13/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C06,../../path/clean/C06/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C02,../../path/mutants/C02/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C05,../../path/clean/C05/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C03,../../path/clean/C03/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C13,../../path/mutants/C13/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C04,../../path/mutants/C04/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C06,../../path/mutants/C06/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C14,../../path/clean/C14/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C02,../../path/clean/C02/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C08,../../path/clean/C08/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C15,../../path/clean/C15/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C12,../../path/clean/C12/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C03,../../path/mutants/C03/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C12,../../path/mutants/C12/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C10,../../path/mutants/C10/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C10,../../path/clean/C10/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C07,../../path/clean/C07/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C11,../../path/mutants/C11/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C09,../../path/mutants/C09/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C07,../../path/mutants/C07/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C01,../../path/mutants/C01/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,mutant,C08,../../path/mutants/C08/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C04,../../path/clean/C04/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C11,../../path/clean/C11/main.tf,n/a.n/a,Best Practices
+kics,e592a0c5-5bdb-414c-9066-5dba7cdea370,IAM Access Analyzer Not Enabled,LOW,clean,C09,../../path/clean/C09/main.tf,n/a.n/a,Best Practices
+kics,1bc1c685-e593-450e-88fb-19db4c82aa1d,IAM Password Without Minimum Length,LOW,mutant,C03,../../path/mutants/C03/main.tf,aws_iam_account_password_policy.strict,Best Practices
+kics,0ca1017d-3b80-423e-bb9c-6cd5898d34bd,Lambda IAM InvokeFunction Misconfigured,LOW,mutant,C01,../../path/mutants/C01/main.tf,aws_iam_policy.app-read-policy,Best Practices
+kics,92fe237e-074c-4262-81a4-2077acb928c1,Sensitive Port Is Exposed To Wide Private Network,LOW,clean,C04,../../path/clean/C04/main.tf,aws_security_group.admin-ssh,Networking and Firewall
+kics,084c6686-2a70-4710-91b1-000393e54c12,Shield Advanced Not In Use,LOW,mutant,C12,../../path/mutants/C12/main.tf,aws_cloudfront_distribution.site,Networking and Firewall
+kics,084c6686-2a70-4710-91b1-000393e54c12,Shield Advanced Not In Use,LOW,mutant,C11,../../path/mutants/C11/main.tf,aws_lb.app-lb-c11,Networking and Firewall
+kics,084c6686-2a70-4710-91b1-000393e54c12,Shield Advanced Not In Use,LOW,mutant,C15,../../path/mutants/C15/main.tf,aws_lb.app-lb-c15,Networking and Firewall
+kics,084c6686-2a70-4710-91b1-000393e54c12,Shield Advanced Not In Use,LOW,mutant,C10,../../path/mutants/C10/main.tf,aws_lb.app-lb-c10,Networking and Firewall
+kics,084c6686-2a70-4710-91b1-000393e54c12,Shield Advanced Not In Use,LOW,clean,C11,../../path/clean/C11/main.tf,aws_lb.app-lb-c11,Networking and Firewall
+kics,084c6686-2a70-4710-91b1-000393e54c12,Shield Advanced Not In Use,LOW,clean,C15,../../path/clean/C15/main.tf,aws_lb.app-lb-c15,Networking and Firewall
+kics,084c6686-2a70-4710-91b1-000393e54c12,Shield Advanced Not In Use,LOW,clean,C10,../../path/clean/C10/main.tf,aws_lb.app-lb-c10,Networking and Firewall
+kics,084c6686-2a70-4710-91b1-000393e54c12,Shield Advanced Not In Use,LOW,clean,C12,../../path/clean/C12/main.tf,aws_cloudfront_distribution.site,Networking and Firewall
+kics,6d3dead4-c6b2-4db7-81bd-3a83eae8f255,Tags Not Copied to RDS Cluster Snapshot,LOW,clean,C06,../../path/clean/C06/main.tf,aws_db_instance.app,Backup
+kics,6d3dead4-c6b2-4db7-81bd-3a83eae8f255,Tags Not Copied to RDS Cluster Snapshot,LOW,mutant,C06,../../path/mutants/C06/main.tf,aws_db_instance.app,Backup
+kics,6d3dead4-c6b2-4db7-81bd-3a83eae8f255,Tags Not Copied to RDS Cluster Snapshot,LOW,clean,C07,../../path/clean/C07/main.tf,aws_db_instance.app,Backup
+kics,6d3dead4-c6b2-4db7-81bd-3a83eae8f255,Tags Not Copied to RDS Cluster Snapshot,LOW,mutant,C07,../../path/mutants/C07/main.tf,aws_db_instance.app,Backup
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C07,../../path/mutants/C07/main.tf,aws_db_instance.app,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C11,../../path/mutants/C11/main.tf,aws_lb_target_group.app-tg-c11,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C15,../../path/clean/C15/main.tf,aws_lb.app-lb-c15,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C10,../../path/clean/C10/main.tf,aws_lb.app-lb-c10,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C10,../../path/clean/C10/main.tf,aws_lb_target_group.app-tg-c10,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C11,../../path/mutants/C11/main.tf,aws_lb.app-lb-c11,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C11,../../path/clean/C11/main.tf,aws_lb_target_group.app-tg-c11,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C01,../../path/clean/C01/main.tf,aws_iam_policy.app-read-policy,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C12,../../path/clean/C12/main.tf,aws_cloudfront_distribution.site,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C15,../../path/mutants/C15/main.tf,aws_lb.app-lb-c15,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C04,../../path/clean/C04/main.tf,aws_security_group.admin-ssh,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C07,../../path/clean/C07/main.tf,aws_db_instance.app,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C09,../../path/clean/C09/main.tf,aws_efs_file_system.shared,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C08,../../path/mutants/C08/main.tf,aws_ebs_volume.data,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C04,../../path/mutants/C04/main.tf,aws_security_group.admin-ssh,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C06,../../path/clean/C06/main.tf,aws_db_instance.app,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C12,../../path/mutants/C12/main.tf,aws_cloudfront_distribution.site,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C06,../../path/mutants/C06/main.tf,aws_db_instance.app,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C13,../../path/clean/C13/main.tf,aws_cloudtrail.main-trail-c13,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C02,../../path/mutants/C02/main.tf,aws_iam_role.app-role,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C10,../../path/mutants/C10/main.tf,aws_lb.app-lb-c10,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C01,../../path/mutants/C01/main.tf,aws_iam_policy.app-read-policy,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C14,../../path/clean/C14/main.tf,aws_cloudtrail.main-trail-c14,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C14,../../path/mutants/C14/main.tf,aws_cloudtrail.main-trail-c14,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C02,../../path/clean/C02/main.tf,aws_iam_role.app-role,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C10,../../path/mutants/C10/main.tf,aws_lb_target_group.app-tg-c10,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C05,../../path/clean/C05/main.tf,aws_s3_bucket.data,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C09,../../path/mutants/C09/main.tf,aws_efs_file_system.shared,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C11,../../path/clean/C11/main.tf,aws_lb.app-lb-c11,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C05,../../path/mutants/C05/main.tf,aws_s3_bucket.data,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,mutant,C13,../../path/mutants/C13/main.tf,aws_cloudtrail.main-trail-c13,Best Practices
+kics,e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10,Resource Not Using Tags,INFO,clean,C08,../../path/clean/C08/main.tf,aws_ebs_volume.data,Best Practices
+kics,4849211b-ac39-479e-ae78-5694d506cb24,Security Group Not Used,INFO,mutant,C04,../../path/mutants/C04/main.tf,aws_security_group.admin-ssh,Access Control
+kics,4849211b-ac39-479e-ae78-5694d506cb24,Security Group Not Used,INFO,clean,C04,../../path/clean/C04/main.tf,aws_security_group.admin-ssh,Access Control

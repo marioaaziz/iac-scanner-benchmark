@@ -1,0 +1,7 @@
+tool,threshold,mutants_blocked,clean_twins_blocked,cases
+checkov,HIGH,n/a,n/a,15
+checkov,MEDIUM,n/a,n/a,15
+trivy,HIGH,10,2,15
+trivy,MEDIUM,12,4,15
+kics,HIGH,6,1,15
+kics,MEDIUM,10,5,15

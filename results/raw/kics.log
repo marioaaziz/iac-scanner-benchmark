@@ -1,0 +1,1108 @@
+[38;2;34;187;51m
+                                                                                                                                                   
+                                                                                                                                                                                                    
+   MLLLLLM             MLLLLLLLLL   LLLLLLL             KLLLLLLLLLLLLLLLL       LLLLLLLLLLLLLLLLLLLLLLL 
+   MMMMMMM           MMMMMMMMMML    MMMMMMMK       LMMMMMMMMMMMMMMMMMMMML   KLMMMMMMMMMMMMMMMMMMMMMMMMM 
+   MMMMMMM         MMMMMMMMML       MMMMMMMK     LMMMMMMMMMMMMMMMMMMMMMML  LMMMMMMMMMMMMMMMMMMMMMMMMMMM 
+   MMMMMMM      MMMMMMMMMML         MMMMMMMK   LMMMMMMMMMMMMMMMMMMMMMMMML LMMMMMMMMMMMMMMMMMMMMMMMMMMMM 
+   MMMMMMM    LMMMMMMMMML           MMMMMMMK  LMMMMMMMMMLLMLLLLLLLLLLLLLL LMMMMMMMLLLLLLLLLLLLLLLLLLLLM 
+   MMMMMMM  MMMMMMMMMLM             MMMMMMMK LMMMMMMMM                    LMMMMMML                      
+   MMMMMMMLMMMMMMMML                MMMMMMMK MMMMMMML                     LMMMMMMMMLLLLLLLLLLLLLMLL     
+   MMMMMMMMMMMMMMMM                 MMMMMMMK MMMMMML                       LMMMMMMMMMMMMMMMMMMMMMMMMML  
+   MMMMMMMMMMMMMMMMMM               MMMMMMMK MMMMMMM                         LMMMMMMMMMMMMMMMMMMMMMMMML 
+   MMMMMMM KLMMMMMMMMML             MMMMMMMK LMMMMMMM                                          MMMMMMMML
+   MMMMMMM    LMMMMMMMMMM           MMMMMMMK LMMMMMMMMLL                                        MMMMMMML
+   MMMMMMM      LMMMMMMMMMLL        MMMMMMMK  LMMMMMMMMMMMMMMMMMMMMMMMMML LLLLLLLLLLLLLLLLLLLLMMMMMMMMMM
+   MMMMMMM        MMMMMMMMMMML      MMMMMMMK   MMMMMMMMMMMMMMMMMMMMMMMMML LMMMMMMMMMMMMMMMMMMMMMMMMMMMM 
+   MMMMMMM          LLMMMMMMMMML    MMMMMMMK     LLMMMMMMMMMMMMMMMMMMMMML LMMMMMMMMMMMMMMMMMMMMMMMMMML  
+   MMMMMMM             MMMMMMMMMML  MMMMMMMK         KLMMMMMMMMMMMMMMMMML LMMMMMMMMMMMMMMMMMMMMMMMLK    
+                                                                                                            
+                                                                                                                                                                                                                                                                                                                        
+
+[0m
+Scanning with Keeping Infrastructure as Code Secure v2.2.1
+
+
+
+
+
+[38;2;91;192;222mSecurity Group Not Used[0m, Severity: [38;2;91;192;222mINFO[0m, Results: 2
+[1mDescription:[0m Security group must be used or not declared
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 284
+[1mRisk Score:[0m 0.0
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/4849211b-ac39-479e-ae78-5694d506cb24
+
+	[38;2;91;192;222m[1]:[0m ../../path/mutants/C04/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_security_group" "admin" {
+[0m		015:   name        = "admin-ssh"
+
+
+	[38;2;91;192;222m[2]:[0m ../../path/clean/C04/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_security_group" "admin" {
+[0m		015:   name        = "admin-ssh"
+
+
+[38;2;91;192;222mResource Not Using Tags[0m, Severity: [38;2;91;192;222mINFO[0m, Results: 32
+[1mDescription:[0m AWS services resource tags are an essential part of managing components. As a best practice, the field 'tags' should have additional tags defined other than 'Name'
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 665
+[1mRisk Score:[0m 0.0
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10
+
+	[38;2;91;192;222m[1]:[0m ../../path/mutants/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+	[38;2;91;192;222m[2]:[0m ../../path/mutants/C11/main.tf:[38;2;34;187;51m28[0m
+
+		027: 
+[38;2;240;173;78m		028: resource "aws_lb_target_group" "app" {
+[0m		029:   name     = "app-tg-c11"
+
+
+	[38;2;91;192;222m[3]:[0m ../../path/clean/C15/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c15"
+
+
+	[38;2;91;192;222m[4]:[0m ../../path/clean/C10/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c10"
+
+
+	[38;2;91;192;222m[5]:[0m ../../path/clean/C10/main.tf:[38;2;34;187;51m28[0m
+
+		027: 
+[38;2;240;173;78m		028: resource "aws_lb_target_group" "app" {
+[0m		029:   name     = "app-tg-c10"
+
+
+	[38;2;91;192;222m[6]:[0m ../../path/mutants/C11/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c11"
+
+
+	[38;2;91;192;222m[7]:[0m ../../path/clean/C11/main.tf:[38;2;34;187;51m28[0m
+
+		027: 
+[38;2;240;173;78m		028: resource "aws_lb_target_group" "app" {
+[0m		029:   name     = "app-tg-c11"
+
+
+	[38;2;91;192;222m[8]:[0m ../../path/clean/C01/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_policy" "app" {
+[0m		015:   name = "app-read-policy"
+
+
+	[38;2;91;192;222m[9]:[0m ../../path/clean/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+	[38;2;91;192;222m[10]:[0m ../../path/mutants/C15/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c15"
+
+
+	[38;2;91;192;222m[11]:[0m ../../path/clean/C04/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_security_group" "admin" {
+[0m		015:   name        = "admin-ssh"
+
+
+	[38;2;91;192;222m[12]:[0m ../../path/clean/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+	[38;2;91;192;222m[13]:[0m ../../path/clean/C09/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_efs_file_system" "shared" {
+[0m		015:   creation_token = "shared-c09"
+
+
+	[38;2;91;192;222m[14]:[0m ../../path/mutants/C08/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_ebs_volume" "data" {
+[0m		015:   availability_zone = "us-west-2a"
+
+
+	[38;2;91;192;222m[15]:[0m ../../path/mutants/C04/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_security_group" "admin" {
+[0m		015:   name        = "admin-ssh"
+
+
+	[38;2;91;192;222m[16]:[0m ../../path/clean/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+	[38;2;91;192;222m[17]:[0m ../../path/mutants/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+	[38;2;91;192;222m[18]:[0m ../../path/mutants/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+	[38;2;91;192;222m[19]:[0m ../../path/clean/C13/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c13"
+
+
+	[38;2;91;192;222m[20]:[0m ../../path/mutants/C02/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_role" "app" {
+[0m		015:   name = "app-role"
+
+
+	[38;2;91;192;222m[21]:[0m ../../path/mutants/C10/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c10"
+
+
+	[38;2;91;192;222m[22]:[0m ../../path/mutants/C01/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_policy" "app" {
+[0m		015:   name = "app-read-policy"
+
+
+	[38;2;91;192;222m[23]:[0m ../../path/clean/C14/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c14"
+
+
+	[38;2;91;192;222m[24]:[0m ../../path/mutants/C14/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c14"
+
+
+	[38;2;91;192;222m[25]:[0m ../../path/clean/C02/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_role" "app" {
+[0m		015:   name = "app-role"
+
+
+	[38;2;91;192;222m[26]:[0m ../../path/mutants/C10/main.tf:[38;2;34;187;51m28[0m
+
+		027: 
+[38;2;240;173;78m		028: resource "aws_lb_target_group" "app" {
+[0m		029:   name     = "app-tg-c10"
+
+
+	[38;2;91;192;222m[27]:[0m ../../path/clean/C05/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_s3_bucket" "data" {
+[0m		015:   bucket = "example-data-bucket-c05"
+
+
+	[38;2;91;192;222m[28]:[0m ../../path/mutants/C09/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_efs_file_system" "shared" {
+[0m		015:   creation_token = "shared-c09"
+
+
+	[38;2;91;192;222m[29]:[0m ../../path/clean/C11/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c11"
+
+
+	[38;2;91;192;222m[30]:[0m ../../path/mutants/C05/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_s3_bucket" "data" {
+[0m		015:   bucket = "example-data-bucket-c05"
+
+
+	[38;2;91;192;222m[31]:[0m ../../path/mutants/C13/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c13"
+
+
+	[38;2;91;192;222m[32]:[0m ../../path/clean/C08/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_ebs_volume" "data" {
+[0m		015:   availability_zone = "us-west-2a"
+
+
+[38;2;237;213;126mTags Not Copied to RDS Cluster Snapshot[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 4
+[1mDescription:[0m Tags of the RDS Cluster should be copied to the respective snapshots to ensure that snapshots retain important metadata for identification, cost allocation, and resource management
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 284
+[1mRisk Score:[0m 1.0
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/6d3dead4-c6b2-4db7-81bd-3a83eae8f255
+
+	[38;2;237;213;126m[1]:[0m ../../path/clean/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+	[38;2;237;213;126m[2]:[0m ../../path/mutants/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+	[38;2;237;213;126m[3]:[0m ../../path/clean/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+	[38;2;237;213;126m[4]:[0m ../../path/mutants/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+[38;2;237;213;126mShield Advanced Not In Use[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 8
+[1mDescription:[0m AWS Shield Advanced should be used for Amazon Route 53 hosted zone, AWS Global Accelerator accelerator, Elastic IP Address, Elastic Load Balancing, and Amazon CloudFront Distribution to protect these resources against robust DDoS attacks
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 665
+[1mRisk Score:[0m 3.3
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/084c6686-2a70-4710-91b1-000393e54c12
+
+	[38;2;237;213;126m[1]:[0m ../../path/mutants/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+	[38;2;237;213;126m[2]:[0m ../../path/mutants/C11/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c11"
+
+
+	[38;2;237;213;126m[3]:[0m ../../path/mutants/C15/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c15"
+
+
+	[38;2;237;213;126m[4]:[0m ../../path/mutants/C10/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c10"
+
+
+	[38;2;237;213;126m[5]:[0m ../../path/clean/C11/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c11"
+
+
+	[38;2;237;213;126m[6]:[0m ../../path/clean/C15/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c15"
+
+
+	[38;2;237;213;126m[7]:[0m ../../path/clean/C10/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c10"
+
+
+	[38;2;237;213;126m[8]:[0m ../../path/clean/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+[38;2;237;213;126mSensitive Port Is Exposed To Wide Private Network[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 1
+[1mDescription:[0m A sensitive port, such as port 23 or port 110, is open for a wide private network in either TCP or UDP protocol
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 200
+[1mRisk Score:[0m 2.9
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/92fe237e-074c-4262-81a4-2077acb928c1
+
+	[38;2;237;213;126m[1]:[0m ../../path/clean/C04/main.tf:[38;2;34;187;51m19[0m
+
+		018: 
+[38;2;240;173;78m		019:   ingress {
+[0m		020:     description = "SSH from internal network"
+
+
+[38;2;237;213;126mLambda IAM InvokeFunction Misconfigured[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 1
+[1mDescription:[0m Lambda permission may be misconfigured if the action field is not filled in by 'lambda:InvokeFunction'
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 710
+[1mRisk Score:[0m 2.3
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/0ca1017d-3b80-423e-bb9c-6cd5898d34bd
+
+	[38;2;237;213;126m[1]:[0m ../../path/mutants/C01/main.tf:[38;2;34;187;51m16[0m
+
+		015:   name = "app-read-policy"
+[38;2;240;173;78m		016:   policy = jsonencode({
+[0m		017:     Version   = "2012-10-17"
+
+
+[38;2;237;213;126mIAM Password Without Minimum Length[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 1
+[1mDescription:[0m IAM password should have the required minimum length
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 522
+[1mRisk Score:[0m 3.3
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/1bc1c685-e593-450e-88fb-19db4c82aa1d
+
+	[38;2;237;213;126m[1]:[0m ../../path/mutants/C03/main.tf:[38;2;34;187;51m15[0m
+
+		014: resource "aws_iam_account_password_policy" "strict" {
+[38;2;240;173;78m		015:   minimum_password_length        = 6
+[0m		016:   require_lowercase_characters   = true
+
+
+[38;2;237;213;126mIAM Access Analyzer Not Enabled[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 30
+[1mDescription:[0m IAM Access Analyzer should be enabled and configured to continuously monitor resource permissions
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 710
+[1mRisk Score:[0m 3.5
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/e592a0c5-5bdb-414c-9066-5dba7cdea370
+
+	[38;2;237;213;126m[1]:[0m ../../path/mutants/C14/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c14"
+
+
+	[38;2;237;213;126m[2]:[0m ../../path/mutants/C15/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c15"
+
+
+	[38;2;237;213;126m[3]:[0m ../../path/clean/C01/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_policy" "app" {
+[0m		015:   name = "app-read-policy"
+
+
+	[38;2;237;213;126m[4]:[0m ../../path/mutants/C05/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_s3_bucket" "data" {
+[0m		015:   bucket = "example-data-bucket-c05"
+
+
+	[38;2;237;213;126m[5]:[0m ../../path/clean/C13/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c13"
+
+
+	[38;2;237;213;126m[6]:[0m ../../path/clean/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+	[38;2;237;213;126m[7]:[0m ../../path/mutants/C02/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_role" "app" {
+[0m		015:   name = "app-role"
+
+
+	[38;2;237;213;126m[8]:[0m ../../path/clean/C05/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_s3_bucket" "data" {
+[0m		015:   bucket = "example-data-bucket-c05"
+
+
+	[38;2;237;213;126m[9]:[0m ../../path/clean/C03/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_account_password_policy" "strict" {
+[0m		015:   minimum_password_length        = 14
+
+
+	[38;2;237;213;126m[10]:[0m ../../path/mutants/C13/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c13"
+
+
+	[38;2;237;213;126m[11]:[0m ../../path/mutants/C04/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_security_group" "admin" {
+[0m		015:   name        = "admin-ssh"
+
+
+	[38;2;237;213;126m[12]:[0m ../../path/mutants/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+	[38;2;237;213;126m[13]:[0m ../../path/clean/C14/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c14"
+
+
+	[38;2;237;213;126m[14]:[0m ../../path/clean/C02/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_role" "app" {
+[0m		015:   name = "app-role"
+
+
+	[38;2;237;213;126m[15]:[0m ../../path/clean/C08/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_ebs_volume" "data" {
+[0m		015:   availability_zone = "us-west-2a"
+
+
+	[38;2;237;213;126m[16]:[0m ../../path/clean/C15/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c15"
+
+
+	[38;2;237;213;126m[17]:[0m ../../path/clean/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+	[38;2;237;213;126m[18]:[0m ../../path/mutants/C03/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_account_password_policy" "strict" {
+[0m		015:   minimum_password_length        = 6
+
+
+	[38;2;237;213;126m[19]:[0m ../../path/mutants/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+	[38;2;237;213;126m[20]:[0m ../../path/mutants/C10/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c10"
+
+
+	[38;2;237;213;126m[21]:[0m ../../path/clean/C10/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c10"
+
+
+	[38;2;237;213;126m[22]:[0m ../../path/clean/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+	[38;2;237;213;126m[23]:[0m ../../path/mutants/C11/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c11"
+
+
+	[38;2;237;213;126m[24]:[0m ../../path/mutants/C09/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_efs_file_system" "shared" {
+[0m		015:   creation_token = "shared-c09"
+
+
+	[38;2;237;213;126m[25]:[0m ../../path/mutants/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+	[38;2;237;213;126m[26]:[0m ../../path/mutants/C01/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_iam_policy" "app" {
+[0m		015:   name = "app-read-policy"
+
+
+	[38;2;237;213;126m[27]:[0m ../../path/mutants/C08/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_ebs_volume" "data" {
+[0m		015:   availability_zone = "us-west-2a"
+
+
+	[38;2;237;213;126m[28]:[0m ../../path/clean/C04/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_security_group" "admin" {
+[0m		015:   name        = "admin-ssh"
+
+
+	[38;2;237;213;126m[29]:[0m ../../path/clean/C11/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_lb" "app" {
+[0m		015:   name                       = "app-lb-c11"
+
+
+	[38;2;237;213;126m[30]:[0m ../../path/clean/C09/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_efs_file_system" "shared" {
+[0m		015:   creation_token = "shared-c09"
+
+
+[38;2;237;213;126mEFS Without KMS[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 2
+[1mDescription:[0m Amazon Elastic Filesystem should have filesystem encryption enabled using KMS CMK customer-managed keys instead of AWS managed-keys
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 311
+[1mRisk Score:[0m 2.0
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/25d251f3-f348-4f95-845c-1090e41a615c
+
+	[38;2;237;213;126m[1]:[0m ../../path/clean/C09/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_efs_file_system" "shared" {
+[0m		015:   creation_token = "shared-c09"
+
+
+	[38;2;237;213;126m[2]:[0m ../../path/mutants/C09/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_efs_file_system" "shared" {
+[0m		015:   creation_token = "shared-c09"
+
+
+[38;2;237;213;126mCloudTrail SNS Topic Name Undefined[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 4
+[1mDescription:[0m Check if SNS topic name is set for CloudTrail
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 703
+[1mRisk Score:[0m 3.6
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/482b7d26-0bdb-4b5f-bf6f-545826c0a3dd
+
+	[38;2;237;213;126m[1]:[0m ../../path/clean/C14/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c14"
+
+
+	[38;2;237;213;126m[2]:[0m ../../path/mutants/C13/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c13"
+
+
+	[38;2;237;213;126m[3]:[0m ../../path/mutants/C14/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c14"
+
+
+	[38;2;237;213;126m[4]:[0m ../../path/clean/C13/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudtrail" "main" {
+[0m		015:   name                          = "main-trail-c13"
+
+
+[38;2;237;213;126mCloudTrail Multi Region Disabled[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 1
+[1mDescription:[0m CloudTrail multi region should be enabled, which means attributes 'is_multi_region_trail' and 'include_global_service_events' should be enabled
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 778
+[1mRisk Score:[0m 2.8
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/8173d5eb-96b5-4aa6-a71b-ecfa153c123d
+
+	[38;2;237;213;126m[1]:[0m ../../path/mutants/C14/main.tf:[38;2;34;187;51m17[0m
+
+		016:   s3_bucket_name                = "example-trail-logs"
+[38;2;240;173;78m		017:   is_multi_region_trail         = false
+[0m		018:   include_global_service_events = true
+
+
+[38;2;237;213;126mCloudTrail Log File Validation Disabled[0m, Severity: [38;2;237;213;126mLOW[0m, Results: 1
+[1mDescription:[0m CloudTrail log file validation should be enabled to determine whether a log file has not been tampered
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 778
+[1mRisk Score:[0m 2.8
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/52ffcfa6-6c70-4ea6-8376-d828d3961669
+
+	[38;2;237;213;126m[1]:[0m ../../path/mutants/C13/main.tf:[38;2;34;187;51m19[0m
+
+		018:   include_global_service_events = true
+[38;2;240;173;78m		019:   enable_log_file_validation    = false
+[0m		020:   kms_key_id                    = "arn:aws:kms:us-west-2:123456789012:key/00000000-0000-0000-0000-000000000000"
+
+
+[38;2;255;114;19mSecurity Group With Unrestricted Access To SSH[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 1
+[1mDescription:[0m 'SSH' (TCP:22) should not be public in AWS Security Group
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 732
+[1mRisk Score:[0m 5.2
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/65905cec-d691-4320-b320-2000436cb696
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C04/main.tf:[38;2;34;187;51m19[0m
+
+		018: 
+[38;2;240;173;78m		019:   ingress {
+[0m		020:     description = "SSH from internal network"
+
+
+[38;2;255;114;19mS3 Bucket Without Versioning[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 2
+[1mDescription:[0m S3 bucket should have versioning enabled
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 710
+[1mRisk Score:[0m 5.7
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/568a4d22-3517-44a6-a7ad-6a7eed88722c
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C05/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_s3_bucket" "data" {
+[0m		015:   bucket = "example-data-bucket-c05"
+
+
+	[38;2;255;114;19m[2]:[0m ../../path/clean/C05/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_s3_bucket" "data" {
+[0m		015:   bucket = "example-data-bucket-c05"
+
+
+[38;2;255;114;19mS3 Bucket Logging Disabled[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 2
+[1mDescription:[0m Server Access Logging should be enabled on S3 Buckets so that all changes are logged and trackable
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 778
+[1mRisk Score:[0m 5.1
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/f861041c-8c9f-4156-acfc-5e6e524f5884
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C05/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_s3_bucket" "data" {
+[0m		015:   bucket = "example-data-bucket-c05"
+
+
+	[38;2;255;114;19m[2]:[0m ../../path/clean/C05/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_s3_bucket" "data" {
+[0m		015:   bucket = "example-data-bucket-c05"
+
+
+[38;2;255;114;19mS3 Bucket Allows Public ACL[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 1
+[1mDescription:[0m S3 bucket allows public ACL
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 284
+[1mRisk Score:[0m 6.2
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/d0cc8694-fcad-43ff-ac86-32331d7e867f
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C05/main.tf:[38;2;34;187;51m20[0m
+
+		019:   bucket                  = aws_s3_bucket.data.id
+[38;2;240;173;78m		020:   block_public_acls       = false
+[0m		021:   block_public_policy     = true
+
+
+[38;2;255;114;19mRDS Without Logging[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 4
+[1mDescription:[0m RDS does not have any kind of logger
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 778
+[1mRisk Score:[0m 5.1
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+	[38;2;255;114;19m[2]:[0m ../../path/clean/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+	[38;2;255;114;19m[3]:[0m ../../path/mutants/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+	[38;2;255;114;19m[4]:[0m ../../path/clean/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+[38;2;255;114;19mIAM policy allows for data exfiltration[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 1
+[1mDescription:[0m This policy contains actions that can retrieve information unrestricted and could lead to data exfiltration
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 200
+[1mRisk Score:[0m 3.0
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/ba2ed23b-52d3-45ca-be25-f6c358d45abd
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C01/main.tf:[38;2;34;187;51m16[0m
+
+		015:   name = "app-read-policy"
+[38;2;240;173;78m		016:   policy = jsonencode({
+[0m		017:     Version   = "2012-10-17"
+
+
+[38;2;255;114;19mIAM Role Allows All Principals To Assume[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 1
+[1mDescription:[0m IAM role allows all services or principals to assume it
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 732
+[1mRisk Score:[0m 6.8
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/12b7e704-37f0-4d1e-911a-44bf60c48c21
+
+	[38;2;255;114;19m[1]:[0m ../../path/clean/C02/main.tf:[38;2;34;187;51m18[0m
+
+		017:     Version   = "2012-10-17"
+[38;2;240;173;78m		018:     Statement = [{ Effect = "Allow", Action = "sts:AssumeRole", Principal = { AWS = "arn:aws:iam::123456789012:root" } }]
+[0m		019:   })
+
+
+[38;2;255;114;19mIAM Policies With Full Privileges[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 1
+[1mDescription:[0m IAM policies shouldn't allow full administrative privileges (for all resources)
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 284
+[1mRisk Score:[0m 6.8
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/2f37c4a3-58b9-4afe-8a87-d7f1d2286f84
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C01/main.tf:[38;2;34;187;51m16[0m
+
+		015:   name = "app-read-policy"
+[38;2;240;173;78m		016:   policy = jsonencode({
+[0m		017:     Version   = "2012-10-17"
+
+
+[38;2;255;114;19mIAM Database Auth Not Enabled[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 4
+[1mDescription:[0m IAM Database Auth Enabled should be configured to true when using compatible engine and version
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 285
+[1mRisk Score:[0m 5.9
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6
+
+	[38;2;255;114;19m[1]:[0m ../../path/clean/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+	[38;2;255;114;19m[2]:[0m ../../path/clean/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+	[38;2;255;114;19m[3]:[0m ../../path/mutants/C07/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c07"
+
+
+	[38;2;255;114;19m[4]:[0m ../../path/mutants/C06/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_db_instance" "app" {
+[0m		015:   identifier                  = "app-db-c06"
+
+
+[38;2;255;114;19mELBv2 LB Access Log Disabled[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 1
+[1mDescription:[0m ELBv2 LBs should have access log enabled to capture detailed information about requests sent to your load balancer.
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 778
+[1mRisk Score:[0m 3.0
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/3e34db4f-0ad9-4290-bfd0-4a9ee884acaf
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C15/main.tf:[38;2;34;187;51m24[0m
+
+		023:     bucket  = "example-lb-logs"
+[38;2;240;173;78m		024:     enabled = false
+[0m		025:   }
+
+
+[38;2;255;114;19mCloudfront Viewer Protocol Policy Allows HTTP[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 1
+[1mDescription:[0m Checks if the connection between CloudFront and the viewer is encrypted
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 319
+[1mRisk Score:[0m 6.8
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/55af1353-2f62-4fa0-a8e1-a210ca2708f5
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C12/main.tf:[38;2;34;187;51m27[0m
+
+		026:     target_origin_id       = "s3-site"
+[38;2;240;173;78m		027:     viewer_protocol_policy = "allow-all"
+[0m		028:     cache_policy_id        = "658327ea-f89d-4fab-a63d-7e88639e58f6"
+
+
+[38;2;255;114;19mCloudFront Without WAF[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 2
+[1mDescription:[0m All AWS CloudFront distributions should be integrated with the Web Application Firewall (AWS WAF) service
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 778
+[1mRisk Score:[0m 4.9
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/1419b4c6-6d5c-4534-9cf6-6a5266085333
+
+	[38;2;255;114;19m[1]:[0m ../../path/clean/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+	[38;2;255;114;19m[2]:[0m ../../path/mutants/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+[38;2;255;114;19mCloudFront Logging Disabled[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 2
+[1mDescription:[0m AWS CloudFront distributions should have logging enabled to collect all viewer requests, which means the attribute 'logging_config' should be defined
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 778
+[1mRisk Score:[0m 5.1
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/94690d79-b3b0-43de-b656-84ebef5753e5
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+	[38;2;255;114;19m[2]:[0m ../../path/clean/C12/main.tf:[38;2;34;187;51m14[0m
+
+		013: 
+[38;2;240;173;78m		014: resource "aws_cloudfront_distribution" "site" {
+[0m		015:   enabled             = true
+
+
+[38;2;255;114;19mALB Listening on HTTP[0m, Severity: [38;2;255;114;19mMEDIUM[0m, Results: 1
+[1mDescription:[0m AWS Application Load Balancer (alb) should not listen on HTTP
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 319
+[1mRisk Score:[0m 6.8
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/de7f5e83-da88-4046-871f-ea18504b1d43
+
+	[38;2;255;114;19m[1]:[0m ../../path/mutants/C10/main.tf:[38;2;34;187;51m42[0m
+
+		041: 
+[38;2;240;173;78m		042:   default_action {
+[0m		043:     type             = "forward"
+
+
+[38;2;187;33;36mUnrestricted Security Group Ingress[0m, Severity: [38;2;187;33;36mHIGH[0m, Results: 1
+[1mDescription:[0m Security groups allow ingress from 0.0.0.0:0 and/or ::/0
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 668
+[1mRisk Score:[0m 7.2
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/4728cd65-a20c-49da-8b31-9c08b423e4db
+
+	[38;2;187;33;36m[1]:[0m ../../path/mutants/C04/main.tf:[38;2;34;187;51m24[0m
+
+		023:     protocol    = "tcp"
+[38;2;240;173;78m		024:     cidr_blocks = ["0.0.0.0/0"]
+[0m		025:   }
+
+
+[38;2;187;33;36mSensitive Port Is Exposed To Entire Network[0m, Severity: [38;2;187;33;36mHIGH[0m, Results: 1
+[1mDescription:[0m A sensitive port, such as port 23 or port 110, is open for the whole network in either TCP or UDP protocol
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 200
+[1mRisk Score:[0m 7.7
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/381c3f2a-ef6f-4eff-99f7-b169cda3422c
+
+	[38;2;187;33;36m[1]:[0m ../../path/mutants/C04/main.tf:[38;2;34;187;51m19[0m
+
+		018: 
+[38;2;240;173;78m		019:   ingress {
+[0m		020:     description = "SSH from internal network"
+
+
+[38;2;187;33;36mIAM Policy Grants Full Permissions[0m, Severity: [38;2;187;33;36mHIGH[0m, Results: 1
+[1mDescription:[0m IAM policy should not grant full permissions to resources from the get-go, instead of granting permissions gradually as necessary.
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 732
+[1mRisk Score:[0m 8.0
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/575a2155-6af1-4026-b1af-d5bc8fe2a904
+
+	[38;2;187;33;36m[1]:[0m ../../path/mutants/C01/main.tf:[38;2;34;187;51m16[0m
+
+		015:   name = "app-read-policy"
+[38;2;240;173;78m		016:   policy = jsonencode({
+[0m		017:     Version   = "2012-10-17"
+
+
+[38;2;187;33;36mEFS Not Encrypted[0m, Severity: [38;2;187;33;36mHIGH[0m, Results: 1
+[1mDescription:[0m Elastic File System (EFS) must be encrypted
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 311
+[1mRisk Score:[0m 7.1
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/48207659-729f-4b5c-9402-f884257d794f
+
+	[38;2;187;33;36m[1]:[0m ../../path/mutants/C09/main.tf:[38;2;34;187;51m16[0m
+
+		015:   creation_token = "shared-c09"
+[38;2;240;173;78m		016:   encrypted      = false
+[0m		017: }
+
+
+[38;2;187;33;36mEBS Volume Encryption Disabled[0m, Severity: [38;2;187;33;36mHIGH[0m, Results: 1
+[1mDescription:[0m EBS volumes should be encrypted
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 311
+[1mRisk Score:[0m 7.1
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/cc997676-481b-4e93-aa81-d19f8c5e9b12
+
+	[38;2;187;33;36m[1]:[0m ../../path/mutants/C08/main.tf:[38;2;34;187;51m17[0m
+
+		016:   size              = 20
+[38;2;240;173;78m		017:   encrypted         = false
+[0m		018: }
+
+
+[38;2;187;33;36mDB Instance Storage Not Encrypted[0m, Severity: [38;2;187;33;36mHIGH[0m, Results: 1
+[1mDescription:[0m AWS DB Instance should have its storage encrypted by setting the parameter to 'true'. The storage_encrypted default value is 'false'.
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 311
+[1mRisk Score:[0m 7.1
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/08bd0760-8752-44e1-9779-7bb369b2b4e4
+
+	[38;2;187;33;36m[1]:[0m ../../path/mutants/C07/main.tf:[38;2;34;187;51m22[0m
+
+		021:   manage_master_user_password = true
+[38;2;240;173;78m		022:   storage_encrypted           = false
+[0m		023:   publicly_accessible         = false
+
+
+[38;2;187;33;36mCross-Account IAM Assume Role Policy Without ExternalId or MFA[0m, Severity: [38;2;187;33;36mHIGH[0m, Results: 1
+[1mDescription:[0m Cross-Account IAM Assume Role Policy should require external ID or MFA to protect cross-account access
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 285
+[1mRisk Score:[0m 8.0
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/09c35abf-5852-4622-ac7a-b987b331232e
+
+	[38;2;187;33;36m[1]:[0m ../../path/clean/C02/main.tf:[38;2;34;187;51m16[0m
+
+		015:   name = "app-role"
+[38;2;240;173;78m		016:   assume_role_policy = jsonencode({
+[0m		017:     Version   = "2012-10-17"
+
+
+[38;2;255;0;0mRDS DB Instance Publicly Accessible[0m, Severity: [38;2;255;0;0mCRITICAL[0m, Results: 1
+[1mDescription:[0m RDS must not be defined with public interface, which means the field 'publicly_accessible' should not be set to 'true' (default is 'false').
+[1mPlatform:[0m Terraform
+[1mCWE:[0m 668
+[1mRisk Score:[0m 8.7
+[1mLearn more about this vulnerability:[0m https://docs.kics.io/latest/queries/terraform-queries/aws/35113e6f-2c6b-414d-beec-7a9482d3b2d1
+
+	[38;2;255;0;0m[1]:[0m ../../path/mutants/C06/main.tf:[38;2;34;187;51m23[0m
+
+		022:   storage_encrypted           = true
+[38;2;240;173;78m		023:   publicly_accessible         = true
+[0m		024:   backup_retention_period     = 7
+
+
+
+Results Summary:
+[38;2;255;0;0mCRITICAL[0m: 1
+[38;2;187;33;36mHIGH[0m: 7
+[38;2;255;114;19mMEDIUM[0m: 24
+[38;2;237;213;126mLOW[0m: 53
+[38;2;91;192;222mINFO[0m: 34
+TOTAL: 119
+
